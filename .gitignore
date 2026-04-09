@@ -1,0 +1,7 @@
+# Ignore node_modules if copied
+node_modules/
+
+# Ignore package files since these are global configs
+bun.lock
+package-lock.json
+package.json
